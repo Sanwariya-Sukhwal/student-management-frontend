@@ -1,0 +1,176 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Segoe UI, sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#667eea,#764ba2);
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.container{
+width:900px;
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+h1{
+text-align:center;
+margin-bottom:25px;
+color:#333;
+}
+
+.form{
+display:flex;
+gap:15px;
+margin-bottom:25px;
+justify-content:center;
+}
+
+.form input{
+padding:10px;
+border:1px solid #ddd;
+border-radius:6px;
+width:180px;
+transition:0.3s;
+}
+
+.form input:focus{
+border-color:#667eea;
+outline:none;
+}
+
+.form button{
+background:#667eea;
+color:white;
+border:none;
+padding:10px 20px;
+border-radius:6px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.form button:hover{
+background:#5a67d8;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+overflow:hidden;
+border-radius:8px;
+}
+
+thead{
+background:#667eea;
+color:white;
+}
+
+th{
+padding:12px;
+font-weight:600;
+}
+
+td{
+padding:12px;
+border-bottom:1px solid #eee;
+text-align:center;
+}
+
+tr:hover{
+background:#f5f7ff;
+}
+
+/* .editBtn{
+background:#f6ad55;
+border:none;
+padding:6px 12px;
+border-radius:5px;
+color:white;
+cursor:pointer;
+margin-right:5px;
+}
+
+.editBtn:hover{
+background:#dd6b20;
+}
+
+.deleteBtn{
+background:#f56565;
+border:none;
+padding:6px 12px;
+border-radius:5px;
+color:white;
+cursor:pointer;
+}
+
+.deleteBtn:hover{
+background:#c53030;
+} */
+
+.actions{
+display:flex;
+justify-content:center;
+gap:10px;
+}
+
+.editBtn{
+background:#f6ad55;
+color:white;
+border:none;
+padding:6px 14px;
+border-radius:5px;
+cursor:pointer;
+font-size:14px;
+}
+
+.editBtn:hover{
+background:#dd6b20;
+}
+
+.deleteBtn{
+background:#f56565;
+color:white;
+border:none;
+padding:6px 14px;
+border-radius:5px;
+cursor:pointer;
+font-size:14px;
+}
+
+.deleteBtn:hover{
+background:#c53030;
+}
+
+.loading{
+text-align:center;
+font-size:22px;
+color:white;
+}
+
+.excelContainer{
+display:flex;
+justify-content:center;
+margin-top:20px;
+}
+
+.excelBtn{
+background:#38a169;
+color:white;
+border:none;
+padding:10px 18px;
+border-radius:6px;
+cursor:pointer;
+margin-bottom:20px;
+}
+
+.excelBtn:hover{
+background:#2f855a;
+}
