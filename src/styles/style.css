@@ -88,32 +88,7 @@ tr:hover{
 background:#f5f7ff;
 }
 
-/* .editBtn{
-background:#f6ad55;
-border:none;
-padding:6px 12px;
-border-radius:5px;
-color:white;
-cursor:pointer;
-margin-right:5px;
-}
 
-.editBtn:hover{
-background:#dd6b20;
-}
-
-.deleteBtn{
-background:#f56565;
-border:none;
-padding:6px 12px;
-border-radius:5px;
-color:white;
-cursor:pointer;
-}
-
-.deleteBtn:hover{
-background:#c53030;
-} */
 
 .actions{
 display:flex;
@@ -173,4 +148,96 @@ margin-bottom:20px;
 
 .excelBtn:hover{
 background:#2f855a;
+}
+
+
+/* ================= RESPONSIVE ================= */
+
+/* Tablets */
+@media (max-width: 900px){
+
+.container{
+width:95%;
+padding:20px;
+}
+
+.form{
+flex-wrap:wrap;
+gap:10px;
+}
+
+.form input{
+width:45%;
+}
+
+.form button{
+width:100%;
+}
+
+table{
+font-size:14px;
+}
+
+}
+
+/* Mobile Devices */
+@media (max-width: 600px){
+
+.container{
+width:95%;
+padding:15px;
+}
+
+h1{
+font-size:22px;
+}
+
+.form{
+flex-direction:column;
+align-items:center;
+}
+
+.form input{
+width:100%;
+}
+
+.form button{
+width:100%;
+}
+
+table{
+font-size:13px;
+}
+
+th, td{
+padding:8px;
+}
+
+.actions{
+flex-direction:column;
+gap:5px;
+}
+
+.editBtn,
+.deleteBtn{
+width:100%;
+}
+
+}
+
+/* Very Small Mobile */
+@media (max-width: 400px){
+
+h1{
+font-size:20px;
+}
+
+table{
+font-size:12px;
+}
+
+th, td{
+padding:6px;
+}
+
 }
