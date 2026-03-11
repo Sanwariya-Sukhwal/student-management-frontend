@@ -18,7 +18,7 @@ The system allows users to:
 
 After deployment on Vercel, the live project will be available at:
 
-https://your-project-name.vercel.app
+https://my-app-student.vercel.app/
 
 
 
@@ -124,7 +124,7 @@ student-management-system
 Follow these steps to run the project locally.
 
 ### 1️⃣ Clone the Repository
-git clone https://github.com/yourusername/student-management-system.git
+git clone https://github.com/Sanwariya-Sukhwal/student-management-frontend.git
 
 
 
@@ -201,7 +201,7 @@ Vercel will automatically detect the **Vite + React project**.
 
 After deployment you will receive a live URL like:
 
-https://student-management-system.vercel.app
+https://my-app-student.vercel.app/
 
 
 # 📌 Assignment Requirements Covered
